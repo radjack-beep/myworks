@@ -1,20 +1,26 @@
-# 涓栫晫鏃堕挓
+# 世界时钟
 
-涓€涓娇鐢?C# WinForms 缂栧啓鐨?Windows 妗岄潰涓栫晫鏃堕挓銆?
-## 鍔熻兘
+一个使用 C# WinForms 编写的 Windows 桌面世界时钟。
 
-- 鏄剧ず鏈湴鏃堕棿锛屼互鍙婂寳浜€佷笢浜€佷鸡鏁︺€佺航绾︺€佹礇鏉夌煻鍜屾倝灏兼椂闂?- 娣诲姞鎴栫Щ闄ゅ叾浠栧煄甯?- 鍒囨崲 12 灏忔椂鍒跺拰 24 灏忔椂鍒?- 鑷姩澶勭悊 Windows 鏃跺尯鍜屽浠ゆ椂瑙勫垯
+## 功能
 
-## 浣跨敤
+- 显示本地时间，以及北京、东京、伦敦、纽约、洛杉矶和悉尼时间
+- 添加或移除其他城市
+- 切换 12 小时制和 24 小时制
+- 自动处理 Windows 时区和夏令时规则
 
-涓嬭浇骞跺弻鍑?`涓栫晫鏃堕挓.exe` 鍗冲彲鍚姩銆傜▼搴忎娇鐢?Windows 鑷甫鐨?.NET Framework锛屼笉闇€瑕佸畨瑁呴澶栦緷璧栥€?
-## 婧愮爜
+## 使用
 
-- `WorldClock.cs`锛欳# WinForms 婧愮爜
-- `涓栫晫鏃堕挓.exe`锛歐indows 鍙墽琛岀▼搴?
-鍙娇鐢?Windows .NET Framework C# 缂栬瘧鍣ㄩ噸鏂扮敓鎴愶細
+下载并双击 `世界时钟.exe` 即可启动。程序使用 Windows 自带的 .NET Framework，不需要安装额外依赖。
+
+## 源码
+
+- `WorldClock.cs`：C# WinForms 源码
+- `世界时钟.exe`：Windows 可执行程序
+
+可使用 Windows .NET Framework C# 编译器重新生成：
 
 ```powershell
-csc.exe /nologo /target:winexe /platform:anycpu /optimize+ /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /out:涓栫晫鏃堕挓.exe WorldClock.cs
+csc.exe /nologo /target:winexe /platform:anycpu /optimize+ /codepage:65001 /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /out:世界时钟.exe WorldClock.cs
 ```
 
